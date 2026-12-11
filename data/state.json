@@ -1,10 +1,10 @@
 {
   "contract_version": "1",
   "emitted_by": "breadth-thrust-signal",
-  "emitted_at": "2026-12-04T23:03:29+00:00",
+  "emitted_at": "2026-12-11T23:03:30+00:00",
   "signals": {
     "conviction_meter": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-11",
       "state": "2",
       "value": 2.0,
       "zone": "dimensions on: d3, d4",
@@ -14,7 +14,7 @@
       "licence": "public",
       "action_hint": "none",
       "source_file": "data/signals.json",
-      "computed_at": "2026-12-04T23:02:47.458256+00:00",
+      "computed_at": "2026-12-11T23:02:53.864372+00:00",
       "cadence": "manual"
     }
   }
